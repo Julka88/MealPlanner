@@ -1,16 +1,16 @@
-# React + Vite
+About This Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project was created as part of my learning journey.
+I developed it to practice and strengthen my skills, explore new technologies, and gain hands-on experience through real implementation.
 
-Currently, two official plugins are available:
+While working on this project, I focused on improving my understanding of core concepts, writing clean and maintainable code, and building a structured development workflow. It served as a practical environment where I could experiment, solve real problems, and grow as a developer.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This repository reflects my progress, dedication, and continuous learning process.
 
-## React Compiler
+О проекте
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Этот проект был создан в рамках моего обучения.
+Я разработала его для практики и отработки навыков, изучения новых технологий и получения практического опыта через реальную реализацию.
 
-## Expanding the ESLint configuration
+Во время работы над проектом я уделяла внимание углублению понимания ключевых концепций, написанию чистого и поддерживаемого кода, а также выстраиванию структурированного процесса разработки. Этот проект стал для меня площадкой для экспериментов, решения реальных задач и профессионального роста.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
